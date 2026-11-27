@@ -1,2 +1,2 @@
-# Activity
-poge ako
+# Laboratory
+Lab Activity
